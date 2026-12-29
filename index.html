@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Mistveil: A Realm Lost to Mist and Myth</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0b1114">
+<meta name="description" content="A spooky open-world sword and sorcery RPG in your browser."><meta property="og:image" content="assets/img/mem_title.webp">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/img/icon180.png"><link rel="apple-touch-icon" href="assets/img/icon180.png"><link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./lib/three.min.js"}}</script></head>
+<body>
+<div id="view"></div><div id="flash"></div><div id="fade"></div><div id="nums"></div>
+<div id="hud" class="hide">
+  <div id="bars"><div class="lv" id="lv">1</div><div class="bs"><div class="bar hp"><i></i><b></b></div><div class="bar mp"><i></i></div><div class="bar st"><i></i></div><div class="bar xp"><i></i></div></div></div>
+  <div id="compass"><canvas width="640" height="56"></canvas></div><div id="obj"></div>
+  <div id="menuB"><button data-b="map" aria-label="Map">🗺</button><button data-b="journal" aria-label="Journal">📖</button><button data-b="inv" aria-label="Inventory">🎒</button><button data-b="esc" aria-label="Menu">☰</button></div>
+  <div id="boss" class="hide"><span></span><em></em><div class="bar hp"><i></i><u></u></div></div>
+  <div id="quick"></div><div id="prompt" class="hide"></div><div id="region"><h2></h2><p></p></div><div id="toasts"></div><div id="bark"></div><div id="pop"></div>
+  <div id="stick"><div id="nub"></div></div>
+  <div id="tb"><button data-b="atk" class="big">⚔</button><button data-b="dodge">⟲</button><button data-b="jump">⤒</button><button data-b="block">🛡</button><button data-b="lock">◎</button></div>
+</div>
+<div id="panel" class="hide"></div><div id="dlg" class="hide"></div><div id="cine" class="hide"></div>
+<div id="title"><div class="veil"></div><div class="tt"><h1>MISTVEIL</h1><p>A Realm Lost to Mist and Myth</p><div id="tmenu"><div id="load"><i></i></div><small id="ltxt">Reading the tide tables…</small></div></div></div>
+<script type="module" src="js/main.js"></script>
+<noscript>Mistveil needs JavaScript.</noscript></body></html>
